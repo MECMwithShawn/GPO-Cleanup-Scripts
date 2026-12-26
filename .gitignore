@@ -1,0 +1,8 @@
+# overview folders hold GPO backups of your domain: never commit them
+backup/
+gpos.csv
+overlaps.csv
+settings.csv
+by-hand.csv
+*.inf
+* audit.csv
